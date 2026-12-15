@@ -1,4 +1,4 @@
-import Book from "./Book";
+import Book from "./Book.jsx";
 import { books } from "../data.js";
 import React from "react";
 
